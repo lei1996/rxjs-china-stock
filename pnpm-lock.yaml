@@ -28,8 +28,8 @@ importers:
         specifier: 28.1.6
         version: 28.1.6
       '@types/node':
-        specifier: 26.6.11
-        version: 26.6.11
+        specifier: 26.6.12
+        version: 26.6.12
       '@typescript-eslint/eslint-plugin':
         specifier: 5.62.0
         version: 5.62.0(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
@@ -62,7 +62,7 @@ importers:
         version: 1.8.0
       jest:
         specifier: 28.1.3
-        version: 28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3))
+        version: 28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3))
       prettier:
         specifier: 3.10.1
         version: 3.10.1
@@ -74,10 +74,10 @@ importers:
         version: 6.1.4
       ts-jest:
         specifier: 28.0.8
-        version: 28.0.8(@babel/core@7.18.13(supports-color@8.1.1))(@jest/types@28.1.3)(babel-jest@28.1.3(@babel/core@7.18.13(supports-color@8.1.1))(supports-color@8.1.1))(jest@28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3)))(typescript@5.9.3)
+        version: 28.0.8(@babel/core@7.18.13(supports-color@8.1.1))(@jest/types@28.1.3)(babel-jest@28.1.3(@babel/core@7.18.13(supports-color@8.1.1))(supports-color@8.1.1))(jest@28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3)))(typescript@5.9.3)
       ts-node:
         specifier: 10.9.1
-        version: 10.9.1(@types/node@26.6.11)(typescript@5.9.3)
+        version: 10.9.1(@types/node@26.6.12)(typescript@5.9.3)
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -474,8 +474,8 @@ packages:
   '@types/json-schema@7.0.11':
     resolution: {integrity: sha512-wOuvG1SN4Us4rez+tylwwwCV1psiNVOkJeM3AUWUNWg/jDQY2+HE/444y5gc+jBmRqASOm2Oeh5c1axHobwRKQ==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/prettier@2.7.0':
     resolution: {integrity: sha512-RI1L7N4JnW5gQw2spvL7Sllfuf1SaHdrZpCHiBlCXjIlufi1SMNnbu2teze3/QE67Fg2tBlH7W+mi4hVNk4p0A==}
@@ -2305,27 +2305,27 @@ snapshots:
   '@jest/console@28.1.3':
     dependencies:
       '@jest/types': 28.1.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       jest-message-util: 28.1.3
       jest-util: 28.1.3
       slash: 3.0.0
 
-  '@jest/core@28.1.3(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3))':
+  '@jest/core@28.1.3(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3))':
     dependencies:
       '@jest/console': 28.1.3
       '@jest/reporters': 28.1.3(supports-color@8.1.1)
       '@jest/test-result': 28.1.3
       '@jest/transform': 28.1.3(supports-color@8.1.1)
       '@jest/types': 28.1.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       ansi-escapes: 4.3.2
       chalk: 4.1.2
       ci-info: 3.3.2
       exit: 0.1.2
       graceful-fs: 4.2.10
       jest-changed-files: 28.1.3
-      jest-config: 28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3))
+      jest-config: 28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3))
       jest-haste-map: 28.1.3
       jest-message-util: 28.1.3
       jest-regex-util: 28.0.2
@@ -2350,7 +2350,7 @@ snapshots:
     dependencies:
       '@jest/fake-timers': 28.1.3
       '@jest/types': 28.1.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       jest-mock: 28.1.3
 
   '@jest/expect-utils@28.1.3':
@@ -2368,7 +2368,7 @@ snapshots:
     dependencies:
       '@jest/types': 28.1.3
       '@sinonjs/fake-timers': 9.1.2
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       jest-message-util: 28.1.3
       jest-mock: 28.1.3
       jest-util: 28.1.3
@@ -2389,7 +2389,7 @@ snapshots:
       '@jest/transform': 28.1.3(supports-color@8.1.1)
       '@jest/types': 28.1.3
       '@jridgewell/trace-mapping': 0.3.15
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       collect-v8-coverage: 1.0.1
       exit: 0.1.2
@@ -2460,7 +2460,7 @@ snapshots:
       '@jest/schemas': 28.1.3
       '@types/istanbul-lib-coverage': 2.0.4
       '@types/istanbul-reports': 3.0.1
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       '@types/yargs': 17.0.11
       chalk: 4.1.2
 
@@ -2548,7 +2548,7 @@ snapshots:
 
   '@types/graceful-fs@4.1.5':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/istanbul-lib-coverage@2.0.4': {}
 
@@ -2567,7 +2567,7 @@ snapshots:
 
   '@types/json-schema@7.0.11': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -3469,7 +3469,7 @@ snapshots:
       '@jest/expect': 28.1.3(supports-color@8.1.1)
       '@jest/test-result': 28.1.3
       '@jest/types': 28.1.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       co: 4.6.0
       dedent: 0.7.0
@@ -3487,16 +3487,16 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jest-cli@28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3)):
+  jest-cli@28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3)):
     dependencies:
-      '@jest/core': 28.1.3(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3))
+      '@jest/core': 28.1.3(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3))
       '@jest/test-result': 28.1.3
       '@jest/types': 28.1.3
       chalk: 4.1.2
       exit: 0.1.2
       graceful-fs: 4.2.10
       import-local: 3.1.0
-      jest-config: 28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3))
+      jest-config: 28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3))
       jest-util: 28.1.3
       jest-validate: 28.1.3
       prompts: 2.4.2
@@ -3506,7 +3506,7 @@ snapshots:
       - supports-color
       - ts-node
 
-  jest-config@28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3)):
+  jest-config@28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3)):
     dependencies:
       '@babel/core': 7.18.13(supports-color@8.1.1)
       '@jest/test-sequencer': 28.1.3
@@ -3531,8 +3531,8 @@ snapshots:
       slash: 3.0.0
       strip-json-comments: 3.1.1
     optionalDependencies:
-      '@types/node': 26.6.11
-      ts-node: 10.9.1(@types/node@26.6.11)(typescript@5.9.3)
+      '@types/node': 26.6.12
+      ts-node: 10.9.1(@types/node@26.6.12)(typescript@5.9.3)
     transitivePeerDependencies:
       - supports-color
 
@@ -3560,7 +3560,7 @@ snapshots:
       '@jest/environment': 28.1.3
       '@jest/fake-timers': 28.1.3
       '@jest/types': 28.1.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       jest-mock: 28.1.3
       jest-util: 28.1.3
 
@@ -3570,7 +3570,7 @@ snapshots:
     dependencies:
       '@jest/types': 28.1.3
       '@types/graceful-fs': 4.1.5
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       anymatch: 3.1.2
       fb-watchman: 2.0.1
       graceful-fs: 4.2.10
@@ -3609,7 +3609,7 @@ snapshots:
   jest-mock@28.1.3:
     dependencies:
       '@jest/types': 28.1.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   jest-pnp-resolver@1.2.2(jest-resolve@28.1.3):
     optionalDependencies:
@@ -3643,7 +3643,7 @@ snapshots:
       '@jest/test-result': 28.1.3
       '@jest/transform': 28.1.3(supports-color@8.1.1)
       '@jest/types': 28.1.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       emittery: 0.10.2
       graceful-fs: 4.2.10
@@ -3720,7 +3720,7 @@ snapshots:
   jest-util@28.1.3:
     dependencies:
       '@jest/types': 28.1.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       chalk: 4.1.2
       ci-info: 3.3.2
       graceful-fs: 4.2.10
@@ -3739,7 +3739,7 @@ snapshots:
     dependencies:
       '@jest/test-result': 28.1.3
       '@jest/types': 28.1.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       ansi-escapes: 4.3.2
       chalk: 4.1.2
       emittery: 0.10.2
@@ -3748,16 +3748,16 @@ snapshots:
 
   jest-worker@28.1.3:
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jest@28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3)):
+  jest@28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3)):
     dependencies:
-      '@jest/core': 28.1.3(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3))
+      '@jest/core': 28.1.3(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3))
       '@jest/types': 28.1.3
       import-local: 3.1.0
-      jest-cli: 28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3))
+      jest-cli: 28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3))
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
@@ -4139,11 +4139,11 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  ts-jest@28.0.8(@babel/core@7.18.13(supports-color@8.1.1))(@jest/types@28.1.3)(babel-jest@28.1.3(@babel/core@7.18.13(supports-color@8.1.1))(supports-color@8.1.1))(jest@28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3)))(typescript@5.9.3):
+  ts-jest@28.0.8(@babel/core@7.18.13(supports-color@8.1.1))(@jest/types@28.1.3)(babel-jest@28.1.3(@babel/core@7.18.13(supports-color@8.1.1))(supports-color@8.1.1))(jest@28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3)))(typescript@5.9.3):
     dependencies:
       bs-logger: 0.2.6
       fast-json-stable-stringify: 2.1.0
-      jest: 28.1.3(@types/node@26.6.11)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3))
+      jest: 28.1.3(@types/node@26.6.12)(supports-color@8.1.1)(ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3))
       jest-util: 28.1.3
       json5: 2.2.1
       lodash.memoize: 4.1.2
@@ -4156,14 +4156,14 @@ snapshots:
       '@jest/types': 28.1.3
       babel-jest: 28.1.3(@babel/core@7.18.13(supports-color@8.1.1))(supports-color@8.1.1)
 
-  ts-node@10.9.1(@types/node@26.6.11)(typescript@5.9.3):
+  ts-node@10.9.1(@types/node@26.6.12)(typescript@5.9.3):
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       '@tsconfig/node10': 1.0.9
       '@tsconfig/node12': 1.0.11
       '@tsconfig/node14': 1.0.3
       '@tsconfig/node16': 1.0.3
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       acorn: 8.8.0
       acorn-walk: 8.2.0
       arg: 4.1.3
